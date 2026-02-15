@@ -1,7 +1,7 @@
 # Dashboard Template - HTML & CSS
 
 This is a practice project built following **Elzero Web School**'s tutorial series:  
-[HTML And CSS Template 4](https://www.youtube.com/playlist?list=PLDoPjvoNmBAy0dU3C3_lNRTSTtqePEsI2)
+[HTML And CSS Template 4](https://www.youtube.com/playlist?list=PLDoPjvoNmBAyGaRGzPVZCkYx5L7Mo9Tbh)
 
 A modern, fully responsive admin dashboard template with multiple pages and a clean, professional design.
 
